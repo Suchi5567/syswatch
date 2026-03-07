@@ -16,15 +16,17 @@ A live terminal system monitor for Linux built in Python.
 git clone https://github.com/Suchi5567/syswatch.git
 cd syswatch
 pip3 install psutil rich --break-system-packages
+sudo cp syswatch.py /usr/local/bin/syswatch
+chmod +x /usr/local/bin/syswatch
 ```
 
 ## Usage
 ```bash
 # Run dashboard
-python3 syswatch.py
+syswatch
 
 # Kill a process
-python3 syswatch.py --kill
+syswatch --kill
 ```
 
 ## Built With
